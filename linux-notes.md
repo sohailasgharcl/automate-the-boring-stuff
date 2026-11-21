@@ -111,15 +111,3 @@ Skimmed: setuid, setgid, the sticky bit.
 | `tar -tf file.tar.gz` | list what is inside |
 | `gzip file` and `gunzip file.gz` | compress and expand one file |
 
-## 8. OverTheWire Bandit (levels 0-5)
-Login: `ssh bandit<N>@bandit.labs.overthewire.org -p 2220`. Each level's password opens the next level.
-(Passwords are not stored in this repo.)
-
-| Level | Task | Commands | What I learned |
-|---|---|---|---|
-| 0 to 1 | Read a file in the home folder | `ls`, `cat readme` | `ls` lists files, `cat` prints them |
-| 1 to 2 | File named `-` | `cat ./-` | A leading `-` looks like an option, so use `./` |
-| 2 to 3 | File name with spaces | `cat "spaces in this filename"` | Quote names with spaces, or use Tab |
-| 3 to 4 | Hidden file | `ls -a`, `cat` | Names starting with `.` are hidden |
-| 4 to 5 | Only the readable file | `file ./*`, `cat` | `file` shows the type, so look for ASCII text |
-| 5 to 6 | File by size and permissions | `find . -type f -size 1033c ! -executable` | `find` filters by type, size and permissions |
