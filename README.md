@@ -15,6 +15,9 @@ Practice scripts and short programs from *Automate the Boring Stuff with Python*
 | chapter-7 | Pattern matching with regular expressions | regular_expression.py |
 | chapter-8 | Input validation | input_validation.py, keep_idiot_busy.py |
 | chapter-9 | Reading and writing files | (reading_writing_files.py) |
+| chapter-11 | Debugging (exceptions, assertions, logging) | debugging.py |
+| chapter-12 | Web scraping (requests and Beautiful Soup) | downloading_files_using_requests.py, modules.py |
+| chapter-16 | Working with CSV and JSON files | removing_headers_from_csv_files.py, csv_json.py |
 
 ## Short programs
 
@@ -31,7 +34,7 @@ Requires Python 3. From the repo folder:
 
 ## Progress
 
-Chapters 1-9 done. More chapters will be added as I complete them.
+Chapters 1-9, 11, 12 and 16 done. Chapters 13-15 read only. More will be added as I go.
 
 ## Author
 
